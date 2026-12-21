@@ -91,8 +91,8 @@ The student that learned from the teacher matched the teacher's accuracy at an e
 The repo already includes the search index and the trained student model, so the app runs right after cloning:
 
 ```bash
-git clone https://github.com/khushu-cs/Rag-Knowledge-Distillation-Platform.git
-cd Rag-Knowledge-Distillation-Platform
+git clone https://github.com/khushu-cs/bank-complaint-intelligence.git
+cd bank-complaint-intelligence
 pip install -r requirements.txt
 streamlit run app.py
 ```
